@@ -30,7 +30,7 @@ const DATA = {
 
   work: [
     { title: "Supervisor Admin Penjualan", img: "assets/g-booth.jpg", pos: "50% 12%", emoji: "📊", g: ["#2563eb", "#06b6d4"], desc: "PT Zunrock Jaya Berkah, Bandung · Januari – November 2026. Memimpin tim admin penjualan 4 orang dan menangani 4 pesanan event (27.500 unit).", tags: ["Kepemimpinan", "Pesanan Event", "Laporan"],
-      points: ["Memimpin dan mengoordinasikan tim admin penjualan beranggotakan 4 orang", "Mengelola pesanan event sejak pencatatan dan pembuatan faktur hingga koordinasi pengiriman", "Memeriksa data pesanan, faktur, dan laporan penjualan serta menyusun laporan berkala untuk atasan", "Pesanan event: PORSENIJAR Sidrap PGRI Sulsel 2026, BTN Fatmawati Run 2026, Moluccas Finrun 2026, Aslah Fit Run 2026 — total 27.500 unit"] },
+      points: ["Memimpin dan mengoordinasikan tim admin penjualan beranggotakan 4 orang", "Mengelola pesanan event sejak pencatatan dan pembuatan faktur hingga koordinasi pengiriman", "Memeriksa data pesanan, faktur, dan laporan penjualan serta menyusun laporan berkala untuk atasan", "Pesanan event: PORSENIJAR Sidrap PGRI Sulsel 2026, BTN Fatmawati Fun Run 2026, Moluccas Fin Run 2026, Aslah Fit Run 2026 — total 27.500 unit"] },
     { title: "Staf Admin Penjualan", img: "assets/g-gudang.jpg", pos: "50% 32%", emoji: "🧾", g: ["#6366f1", "#8b5cf6"], desc: "PT Zunrock Jaya Berkah, Bandung · April – Desember 2025. Pencatatan pesanan, faktur, rekap penjualan, dan 4 pesanan event (7.000 unit).", tags: ["Administrasi", "Faktur"],
       points: ["Mencatat pesanan, membuat faktur, dan merekap penjualan harian serta bulanan", "Berkoordinasi dengan tim penjualan dan gudang untuk pengiriman barang", "Pesanan event: HUT PGRI Sidrap 2025, Porprov Manado Juara 2025, Kemenperin Porya Festival 2025, Atta Halilintar edisi 17 Agustus 2025 — total 7.000 unit"] },
     { title: "Social Media Specialist (Freelance)", img: "", emoji: "📱", g: ["#ec4899", "#f59e0b"], desc: "Zaurost Fashion · Januari – Maret 2025. Membuat video promosi produk fashion yang meraih 2,3 juta tayangan.", tags: ["Media Sosial", "Video", "Konten"], demo: "https://vt.tiktok.com/ZSsbX3h6P/", linkLabel: "Lihat Video",
@@ -40,12 +40,12 @@ const DATA = {
   ],
 
   events: [
-    { title: "PORSENIJAR Sidrap PGRI Sulsel 2026", img: "", emoji: "🏆", g: ["#2563eb", "#7c3aed"], desc: "25.000 topi, jersey, setelan training, dan sepatu.", tags: ["2026", "25.000 unit", "Supervisor"] },
-    { title: "BTN Fatmawati Run 2026", img: "", emoji: "🏃", g: ["#0ea5e9", "#22d3ee"], desc: "1.000 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "1.000 paket", "Supervisor"] },
-    { title: "Moluccas Finrun 2026", img: "", emoji: "🏅", g: ["#10b981", "#06b6d4"], desc: "1.000 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "1.000 paket", "Supervisor"] },
+    { title: "PORSENIJAR Sidrap PGRI Sulsel 2026", img: "assets/ev-porsenijar.jpg", pos: "50% 26%", emoji: "🏆", g: ["#2563eb", "#7c3aed"], desc: "25.000 topi, jersey, setelan training, dan sepatu.", tags: ["2026", "25.000 unit", "Supervisor"] },
+    { title: "BTN Fatmawati Fun Run 2026", img: "assets/ev-fatmawati.jpg", pos: "50% 14%", emoji: "🏃", g: ["#0ea5e9", "#22d3ee"], desc: "1.000 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "1.000 paket", "Supervisor"] },
+    { title: "Moluccas Fin Run 2026", img: "assets/ev-moluccas.jpg", pos: "50% 58%", emoji: "🏅", g: ["#10b981", "#06b6d4"], desc: "1.000 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "1.000 paket", "Supervisor"] },
     { title: "Aslah Fit Run 2026", img: "assets/g-aslah.jpg", pos: "40% 35%", emoji: "👟", g: ["#f59e0b", "#ef4444"], desc: "500 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "500 paket", "Supervisor"] },
     { title: "HUT PGRI Sidrap 2025", img: "", emoji: "👕", g: ["#6366f1", "#ec4899"], desc: "4.500 jersey.", tags: ["2025", "4.500 unit", "Staf Admin"] },
-    { title: "Porprov Manado Juara 2025", img: "", emoji: "🥇", g: ["#ef4444", "#f97316"], desc: "1.400 setelan training.", tags: ["2025", "1.400 unit", "Staf Admin"] },
+    { title: "Porprov Manado Juara 2025", img: "assets/ev-porprov.jpg", pos: "50% 40%", emoji: "🥇", g: ["#ef4444", "#f97316"], desc: "1.400 setelan training.", tags: ["2025", "1.400 unit", "Staf Admin"] },
     { title: "Kemenperin Porya Festival 2025", img: "", emoji: "🎽", g: ["#14b8a6", "#3b82f6"], desc: "1.000 medali dan jersey.", tags: ["2025", "1.000 unit", "Staf Admin"] },
     { title: "Atta Halilintar edisi 17 Agustus 2025", img: "", emoji: "🇮🇩", g: ["#dc2626", "#f43f5e"], desc: "100 jersey custom.", tags: ["2025", "100 unit", "Staf Admin"] },
   ],
