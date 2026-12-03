@@ -47,7 +47,7 @@ const DATA = {
     { title: "HUT PGRI Sidrap 2025", img: "assets/ev-hut-pgri.jpg", pos: "50% 45%", emoji: "👕", g: ["#6366f1", "#ec4899"], desc: "4.500 jersey.", tags: ["2025", "4.500 unit", "Staf Admin"] },
     { title: "Porprov Manado Juara 2025", img: "assets/ev-porprov.jpg", pos: "50% 40%", emoji: "🥇", g: ["#ef4444", "#f97316"], desc: "1.400 setelan training.", tags: ["2025", "1.400 unit", "Staf Admin"] },
     { title: "Kemenperin Porya Festival 2025", img: "", emoji: "🎽", g: ["#14b8a6", "#3b82f6"], desc: "1.000 medali dan jersey.", tags: ["2025", "1.000 unit", "Staf Admin"] },
-    { title: "Atta Halilintar edisi 17 Agustus 2025", img: "", emoji: "🇮🇩", g: ["#dc2626", "#f43f5e"], desc: "100 jersey custom.", tags: ["2025", "100 unit", "Staf Admin"] },
+    { title: "Atta Halilintar edisi 17 Agustus 2025", img: "assets/ev-atta.jpg", pos: "50% 50%", emoji: "🇮🇩", g: ["#dc2626", "#f43f5e"], desc: "100 jersey custom.", tags: ["2025", "100 unit", "Staf Admin"] },
   ],
 
   skills: [
