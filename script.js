@@ -264,46 +264,6 @@ $("#contactForm").addEventListener("submit", (e) => {
   window.location.href = `mailto:${DATA.email}?subject=${subject}&body=${body}`;
 });
 
-/* ---------- Komentar (tersimpan di browser pengunjung) ---------- */
-const STORE = "temi-portfolio-comments";
-const loadComments = () => { try { return JSON.parse(localStorage.getItem(STORE)) || []; } catch { return []; } };
-const saveComments = (c) => { try { localStorage.setItem(STORE, JSON.stringify(c)); } catch { /* storage penuh/diblokir */ } };
-let comments = loadComments();
-
-function renderComments() {
-  $("#commentCount").textContent = `(${comments.length})`;
-  $("#commentList").innerHTML = comments.length ? comments.map((c) => `
-    <li class="comment">
-      <span class="avatar">${c.photo ? `<img src="${c.photo}" alt="">` : esc(initials(c.name))}</span>
-      <div class="c-body"><div class="c-head"><b>${esc(c.name)}</b><small>${new Date(c.time).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" })}</small></div><p>${esc(c.text)}</p></div>
-    </li>`).join("")
-    : `<li class="no-comment"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M6.2 18.4a7 7 0 0 1 11.6 0"/></svg>No comments yet. Start the conversation!</li>`;
-}
-renderComments();
-
-let photoData = "";
-$("#photoInput").addEventListener("change", (e) => {
-  const file = e.target.files[0]; photoData = "";
-  if (!file) { $("#fileName").textContent = "Choose Profile Photo"; return; }
-  if (file.size > 5 * 1024 * 1024) { alert("Ukuran file maksimal 5MB"); e.target.value = ""; $("#fileName").textContent = "Choose Profile Photo"; return; }
-  $("#fileName").textContent = file.name;
-  const img = new Image();
-  img.onload = () => { // perkecil ke 96px agar hemat penyimpanan
-    const c = document.createElement("canvas"); c.width = c.height = 96;
-    const s = Math.min(img.width, img.height);
-    c.getContext("2d").drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, 96, 96);
-    photoData = c.toDataURL("image/jpeg", 0.8); URL.revokeObjectURL(img.src);
-  };
-  img.src = URL.createObjectURL(file);
-});
-$("#commentForm").addEventListener("submit", (e) => {
-  e.preventDefault();
-  const f = e.target;
-  comments.unshift({ name: f.name.value.trim(), text: f.text.value.trim(), photo: photoData, time: Date.now() });
-  saveComments(comments); renderComments();
-  f.reset(); photoData = ""; $("#fileName").textContent = "Choose Profile Photo";
-});
-
 /* ---------- Navbar: pill aktif + maskot ---------- */
 const nav = $("#nav"), pill = $("#navPill"), mascot = $("#mascot");
 const navLinks = $$(".nav a");
