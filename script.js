@@ -5,51 +5,63 @@
    ===================================================================== */
 const DATA = {
   email: "thtemi666@gmail.com",
-  cv: "", // link CV (mis. Google Drive). Kosong = tombol "View CV" disembunyikan.
+  cv: "assets/CV_Temi_Hizkia.pdf", // link CV. Kosong = tombol "View CV" disembunyikan.
 
   education: [
-    { org: "SMK MJPS 1 Tasikmalaya", logo: "", date: "", role: "Sekolah Menengah Kejuruan", sub: "Tasikmalaya", tag: "SMK" },
-    { org: "SMP Negeri 6 Tasikmalaya", logo: "", date: "", role: "Sekolah Menengah Pertama", sub: "Tasikmalaya", tag: "SMP" },
-    { org: "SD Negeri Lewo 2 Tasikmalaya", logo: "", date: "", role: "Sekolah Dasar", sub: "Tasikmalaya", tag: "SD" },
+    { org: "SMK MJPS 1 Tasikmalaya", logo: "", date: "Lulus 2021", role: "Teknik Kendaraan Ringan (TKR)", sub: "Tasikmalaya", tag: "SMK" },
+    { org: "SMP Negeri 6 Tasikmalaya", logo: "", date: "Lulus 2018", role: "Sekolah Menengah Pertama", sub: "Tasikmalaya", tag: "SMP" },
+    { org: "SD Negeri Lewo 2 Tasikmalaya", logo: "", date: "Lulus 2015", role: "Sekolah Dasar", sub: "Tasikmalaya", tag: "SD" },
   ],
 
   experience: [
-    { org: "PT Zunrock Jaya Berkah", logo: "", date: "Jan – Nov 2026", role: "Supervisor Admin Penjualan", sub: "PT Zunrock Jaya Berkah", tag: "Supervisor" },
-    { org: "PT Zunrock Jaya Berkah", logo: "", date: "Apr – Des 2025", role: "Staf Admin Penjualan", sub: "PT Zunrock Jaya Berkah", tag: "Admin" },
-    { org: "Zaurost Fashion", logo: "", date: "Jan – Mar 2025", role: "Social Media Specialist", sub: "Zaurost Fashion", tag: "Media Sosial" },
-    { org: "Warung Sembako & Agen BRILink", logo: "", date: "2021 – 2024", role: "Pengelola Usaha", sub: "Usaha Keluarga, Tasikmalaya", tag: "Ritel" },
+    { org: "PT Zunrock Jaya Berkah", logo: "", date: "Jan – Nov 2026", role: "Supervisor Admin Penjualan", sub: "Bandung", tag: "Supervisor" },
+    { org: "PT Zunrock Jaya Berkah", logo: "", date: "Apr – Des 2025", role: "Staf Admin Penjualan", sub: "Bandung", tag: "Admin" },
+    { org: "Zaurost Fashion", logo: "", date: "Jan – Mar 2025", role: "Social Media Specialist", sub: "Media Sosial", tag: "Freelance" },
+    { org: "Warung Sembako & Agen BRILink", logo: "", date: "2021 – 2024", role: "Pengelola Usaha Keluarga", sub: "Tasikmalaya", tag: "Ritel" },
   ],
 
-  // Tab di bagian Portofolio (juga dipakai untuk 3 folder di bagian About)
+  // Tab di bagian Portofolio (juga dipakai untuk folder di bagian About)
   tabs: [
     { key: "work", label: "Pekerjaan", icon: '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/>' },
+    { key: "events", label: "Pesanan Event", icon: '<path d="M20.4 7.6 16 3l-2 2a2 2 0 0 1-4 0L8 3 3.6 7.6 6 10l1-1v12h10V9l1 1z"/>' },
     { key: "skills", label: "Keahlian", icon: '<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>' },
     { key: "achievements", label: "Pencapaian", icon: '<path d="M6 9H4a2 2 0 0 1 0-4h2M18 9h2a2 2 0 0 0 0-4h-2M6 3h12v6a6 6 0 0 1-12 0zM12 15v4M8 22h8M9 19h6"/>' },
   ],
 
   work: [
-    { title: "Supervisor Admin Penjualan", img: "", emoji: "📊", g: ["#2563eb", "#06b6d4"], desc: "PT Zunrock Jaya Berkah · Januari – November 2026. Mengawasi dan mengoordinasikan tim admin penjualan.", tags: ["Kepemimpinan", "Laporan Penjualan"],
-      points: ["Mengawasi dan mengoordinasikan pekerjaan tim admin penjualan", "Memeriksa ketepatan data pesanan, faktur, dan laporan penjualan", "Menyusun laporan penjualan berkala untuk atasan"] },
-    { title: "Staf Admin Penjualan", img: "", emoji: "🧾", g: ["#6366f1", "#8b5cf6"], desc: "PT Zunrock Jaya Berkah · April – Desember 2025. Input pesanan, faktur, dan rekap penjualan.", tags: ["Administrasi", "Faktur"],
-      points: ["Menginput pesanan dan membuat faktur penjualan", "Merekap data penjualan harian dan bulanan", "Berkoordinasi dengan tim sales dan gudang soal pengiriman barang"] },
-    { title: "Social Media Specialist", img: "", emoji: "📱", g: ["#ec4899", "#f59e0b"], desc: "Zaurost Fashion · Januari – Maret 2025. Mengelola akun media sosial dan konten promosi produk fashion.", tags: ["Media Sosial", "Konten"],
-      points: ["Mengelola akun media sosial perusahaan dan menyusun jadwal unggahan konten", "Membuat dan mengunggah konten promosi produk fashion", "Membalas komentar dan pesan dari calon pembeli"] },
-    { title: "Pengelola Warung Sembako & Agen BRILink", img: "", emoji: "🏪", g: ["#10b981", "#0ea5e9"], desc: "Usaha Keluarga, Tasikmalaya · 2021 – 2024. Operasional warung dan layanan transaksi BRILink.", tags: ["Ritel", "Keuangan", "Pelayanan"],
-      points: ["Mengelola operasional harian warung, termasuk stok barang, belanja ke pemasok, dan pencatatan penjualan", "Melayani transaksi BRILink: tarik tunai, setor tunai, transfer, dan pembayaran tagihan", "Mengelola kas harian dan memastikan saldo transaksi selalu sesuai", "Melayani pelanggan dengan cepat dan ramah"] },
+    { title: "Supervisor Admin Penjualan", img: "", emoji: "📊", g: ["#2563eb", "#06b6d4"], desc: "PT Zunrock Jaya Berkah, Bandung · Januari – November 2026. Memimpin tim admin penjualan 4 orang dan menangani 4 pesanan event (27.500 unit).", tags: ["Kepemimpinan", "Pesanan Event", "Laporan"],
+      points: ["Memimpin dan mengoordinasikan tim admin penjualan beranggotakan 4 orang", "Mengelola pesanan event sejak pencatatan dan pembuatan faktur hingga koordinasi pengiriman", "Memeriksa data pesanan, faktur, dan laporan penjualan serta menyusun laporan berkala untuk atasan", "Pesanan event: PORSENIJAR Sidrap PGRI Sulsel 2026, BTN Fatmawati Run 2026, Moluccas Finrun 2026, Aslah Fit Run 2026 — total 27.500 unit"] },
+    { title: "Staf Admin Penjualan", img: "", emoji: "🧾", g: ["#6366f1", "#8b5cf6"], desc: "PT Zunrock Jaya Berkah, Bandung · April – Desember 2025. Pencatatan pesanan, faktur, rekap penjualan, dan 4 pesanan event (7.000 unit).", tags: ["Administrasi", "Faktur"],
+      points: ["Mencatat pesanan, membuat faktur, dan merekap penjualan harian serta bulanan", "Berkoordinasi dengan tim penjualan dan gudang untuk pengiriman barang", "Pesanan event: HUT PGRI Sidrap 2025, Porprov Manado Juara 2025, Kemenperin Porya Festival 2025, Atta Halilintar edisi 17 Agustus 2025 — total 7.000 unit"] },
+    { title: "Social Media Specialist (Freelance)", img: "", emoji: "📱", g: ["#ec4899", "#f59e0b"], desc: "Zaurost Fashion · Januari – Maret 2025. Membuat video promosi produk fashion yang meraih 2,3 juta tayangan.", tags: ["Media Sosial", "Video", "Konten"],
+      points: ["Membuat video promosi produk fashion yang meraih 2,3 juta tayangan", "Mengelola akun media sosial, menyusun jadwal konten, dan mengunggah materi promosi", "Menjawab komentar dan pesan dari calon pembeli"] },
+    { title: "Warung Sembako & Agen BRILink", img: "", emoji: "🏪", g: ["#10b981", "#0ea5e9"], desc: "Pengelola usaha keluarga, Tasikmalaya · 2021 – 2024. Operasional warung dan layanan transaksi BRILink.", tags: ["Ritel", "Keuangan", "Pelayanan"],
+      points: ["Mengelola stok, berbelanja ke pemasok, dan mencatat penjualan harian", "Melayani pelanggan untuk tarik tunai, setor tunai, transfer, dan pembayaran tagihan", "Mengelola kas harian dan mencocokkan saldo dengan catatan transaksi"] },
+  ],
+
+  events: [
+    { title: "PORSENIJAR Sidrap PGRI Sulsel 2026", img: "", emoji: "🏆", g: ["#2563eb", "#7c3aed"], desc: "25.000 topi, jersey, setelan training, dan sepatu.", tags: ["2026", "25.000 unit", "Supervisor"] },
+    { title: "BTN Fatmawati Run 2026", img: "", emoji: "🏃", g: ["#0ea5e9", "#22d3ee"], desc: "1.000 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "1.000 paket", "Supervisor"] },
+    { title: "Moluccas Finrun 2026", img: "", emoji: "🏅", g: ["#10b981", "#06b6d4"], desc: "1.000 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "1.000 paket", "Supervisor"] },
+    { title: "Aslah Fit Run 2026", img: "", emoji: "👟", g: ["#f59e0b", "#ef4444"], desc: "500 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "500 paket", "Supervisor"] },
+    { title: "HUT PGRI Sidrap 2025", img: "", emoji: "👕", g: ["#6366f1", "#ec4899"], desc: "4.500 jersey.", tags: ["2025", "4.500 unit", "Staf Admin"] },
+    { title: "Porprov Manado Juara 2025", img: "", emoji: "🥇", g: ["#ef4444", "#f97316"], desc: "1.400 setelan training.", tags: ["2025", "1.400 unit", "Staf Admin"] },
+    { title: "Kemenperin Porya Festival 2025", img: "", emoji: "🎽", g: ["#14b8a6", "#3b82f6"], desc: "1.000 medali dan jersey.", tags: ["2025", "1.000 unit", "Staf Admin"] },
+    { title: "Atta Halilintar edisi 17 Agustus 2025", img: "", emoji: "🇮🇩", g: ["#dc2626", "#f43f5e"], desc: "100 jersey custom.", tags: ["2025", "100 unit", "Staf Admin"] },
   ],
 
   skills: [
-    { title: "Administrasi & Pelaporan Penjualan", img: "", emoji: "📈", g: ["#2563eb", "#22d3ee"], desc: "Input pesanan, pembuatan faktur, rekap data, dan penyusunan laporan penjualan berkala.", tags: ["Administrasi"] },
-    { title: "Pengelolaan Media Sosial & Konten", img: "", emoji: "🎬", g: ["#ec4899", "#a855f7"], desc: "Menyusun jadwal unggahan, membuat konten promosi, dan berinteraksi dengan calon pembeli.", tags: ["Media Sosial"] },
-    { title: "Pengelolaan Kas & Transaksi Keuangan", img: "", emoji: "💰", g: ["#10b981", "#84cc16"], desc: "Mengelola kas harian dan transaksi BRILink dengan saldo yang selalu sesuai.", tags: ["Keuangan"] },
-    { title: "Pelayanan Pelanggan", img: "", emoji: "🤝", g: ["#f59e0b", "#ef4444"], desc: "Terbiasa melayani pelanggan dengan cepat, ramah, dan teliti.", tags: ["Pelayanan"] },
-    { title: "Kepemimpinan & Koordinasi Tim", img: "", emoji: "👥", g: ["#6366f1", "#2563eb"], desc: "Memimpin tim admin penjualan dan berkoordinasi dengan tim sales serta gudang.", tags: ["Kepemimpinan"] },
-    { title: "Bahasa", img: "", emoji: "🗣️", g: ["#0ea5e9", "#6366f1"], desc: "Bahasa Indonesia (aktif).", tags: ["Bahasa"] },
+    { title: "Administrasi", img: "", emoji: "📈", g: ["#2563eb", "#22d3ee"], desc: "Administrasi dan pelaporan penjualan, pengelolaan kas dan transaksi keuangan, serta pelayanan pelanggan.", tags: ["Penjualan", "Keuangan", "Pelayanan"] },
+    { title: "Kepemimpinan", img: "", emoji: "👥", g: ["#6366f1", "#2563eb"], desc: "Memimpin dan mengoordinasikan tim admin penjualan.", tags: ["Tim 4 orang"] },
+    { title: "Konten & Teknologi", img: "", emoji: "🎬", g: ["#ec4899", "#a855f7"], desc: "Pengelolaan media sosial dan pembuatan konten. Pemanfaatan AI untuk membuat aplikasi dan situs web, menyusun konten, dan mengolah data.", tags: ["Media Sosial", "AI"] },
+    { title: "Perangkat Lunak", img: "", emoji: "💻", g: ["#10b981", "#84cc16"], desc: "Microsoft Excel, Microsoft Word, Google Sheets, Canva, CapCut, dan CorelDRAW.", tags: ["Excel", "Word", "Google Sheets", "Canva", "CapCut", "CorelDRAW"] },
+    { title: "Bahasa", img: "", emoji: "🗣️", g: ["#0ea5e9", "#6366f1"], desc: "Bahasa Indonesia dan Sunda.", tags: ["Indonesia", "Sunda"] },
   ],
 
   achievements: [
-    { title: "Promosi menjadi Supervisor", img: "", emoji: "🏆", g: ["#f59e0b", "#eab308"], desc: "Dipromosikan dari Staf menjadi Supervisor Admin Penjualan di PT Zunrock Jaya Berkah dalam waktu kurang dari setahun.", tags: ["PT Zunrock Jaya Berkah", "2026"] },
-    { title: "Mengelola Usaha Ritel & Agen BRILink", img: "", emoji: "🏪", g: ["#10b981", "#06b6d4"], desc: "Mengelola operasional warung sembako dan layanan BRILink keluarga selama 2021 – 2024.", tags: ["Usaha Keluarga", "2021 – 2024"] },
+    { title: "Promosi menjadi Supervisor dalam 9 Bulan", img: "", emoji: "🚀", g: ["#f59e0b", "#eab308"], desc: "Dipromosikan dari Staf menjadi Supervisor Admin Penjualan di PT Zunrock Jaya Berkah dalam 9 bulan.", tags: ["PT Zunrock Jaya Berkah"] },
+    { title: "8 Pesanan Event · 34.500 Unit", img: "", emoji: "📦", g: ["#2563eb", "#06b6d4"], desc: "Menangani 8 pesanan event olahraga dengan total 34.500 unit, termasuk satu pesanan sebesar 25.000 unit.", tags: ["2025 – 2026"] },
+    { title: "Video Promosi 2,3 Juta Tayangan", img: "", emoji: "🎥", g: ["#ec4899", "#f43f5e"], desc: "Membuat video promosi produk fashion untuk Zaurost Fashion yang meraih 2,3 juta tayangan.", tags: ["Zaurost Fashion", "2025"] },
   ],
 
   socials: [
