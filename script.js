@@ -4,42 +4,58 @@
    (kosongkan "" untuk memakai placeholder otomatis).
    ===================================================================== */
 const DATA = {
-  email: "email@contoh.com",
+  email: "thtemi666@gmail.com",
+  cv: "", // link CV (mis. Google Drive). Kosong = tombol "View CV" disembunyikan.
 
   education: [
-    { org: "Nama Universitas", logo: "", date: "2025 – Sekarang", role: "Program Studi Anda", sub: "Fakultas Anda", tag: "Undergraduate" },
-    { org: "Nama SMA / SMK", logo: "", date: "2022 – 2025", role: "Jurusan Anda", sub: "Senior High School", tag: "SMA" },
+    { org: "SMK MJPS 1 Tasikmalaya", logo: "", date: "", role: "Sekolah Menengah Kejuruan", sub: "Tasikmalaya", tag: "SMK" },
+    { org: "SMP Negeri 6 Tasikmalaya", logo: "", date: "", role: "Sekolah Menengah Pertama", sub: "Tasikmalaya", tag: "SMP" },
+    { org: "SD Negeri Lewo 2 Tasikmalaya", logo: "", date: "", role: "Sekolah Dasar", sub: "Tasikmalaya", tag: "SD" },
   ],
 
   experience: [
-    { org: "Organisasi / Perusahaan", logo: "", date: "2026", role: "Posisi Anda", sub: "Lokasi", tag: "Internship" },
-    { org: "Komunitas Kampus", logo: "", date: "2025 – 2026", role: "Core Team Member", sub: "Universitas", tag: "Community" },
-    { org: "Kepanitiaan Event", logo: "", date: "2025", role: "Staff Divisi IT", sub: "Kampus", tag: "Committee" },
+    { org: "PT Zunrock Jaya Berkah", logo: "", date: "Jan – Nov 2026", role: "Supervisor Admin Penjualan", sub: "PT Zunrock Jaya Berkah", tag: "Supervisor" },
+    { org: "PT Zunrock Jaya Berkah", logo: "", date: "Apr – Des 2025", role: "Staf Admin Penjualan", sub: "PT Zunrock Jaya Berkah", tag: "Admin" },
+    { org: "Zaurost Fashion", logo: "", date: "Jan – Mar 2025", role: "Social Media Specialist", sub: "Zaurost Fashion", tag: "Media Sosial" },
+    { org: "Warung Sembako & Agen BRILink", logo: "", date: "2021 – 2024", role: "Pengelola Usaha", sub: "Usaha Keluarga, Tasikmalaya", tag: "Ritel" },
   ],
 
-  projects: [
-    { title: "Website Toko Online", img: "", emoji: "🛒", g: ["#6366f1", "#06b6d4"], desc: "Website e-commerce dengan katalog produk, keranjang belanja, dan proses checkout yang mudah.", tags: ["React", "Tailwind", "Node.js"], demo: "#", code: "#" },
-    { title: "Aplikasi Catatan", img: "", emoji: "📝", g: ["#ec4899", "#f59e0b"], desc: "Aplikasi to-do dan catatan harian dengan penyimpanan lokal serta mode gelap.", tags: ["JavaScript", "CSS"], demo: "#", code: "#" },
-    { title: "Aplikasi Cuaca", img: "", emoji: "🌦️", g: ["#10b981", "#3b82f6"], desc: "Menampilkan prakiraan cuaca real-time berdasarkan lokasi pengguna menggunakan REST API.", tags: ["JavaScript", "API"], demo: "#", code: "" },
-    { title: "Desain UI Aplikasi Mobile", img: "", emoji: "📱", g: ["#8b5cf6", "#ec4899"], desc: "Perancangan UI/UX aplikasi mobile mulai dari riset pengguna, wireframe, hingga prototype.", tags: ["Figma", "UI/UX"], demo: "", code: "" },
+  // Tab di bagian Portofolio (juga dipakai untuk 3 folder di bagian About)
+  tabs: [
+    { key: "work", label: "Pekerjaan", icon: '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/>' },
+    { key: "skills", label: "Keahlian", icon: '<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>' },
+    { key: "achievements", label: "Pencapaian", icon: '<path d="M6 9H4a2 2 0 0 1 0-4h2M18 9h2a2 2 0 0 0 0-4h-2M6 3h12v6a6 6 0 0 1-12 0zM12 15v4M8 22h8M9 19h6"/>' },
   ],
 
-  certificates: [
-    { title: "Sertifikat Web Development", img: "", emoji: "📜", g: ["#0ea5e9", "#22d3ee"], desc: "Sertifikat penyelesaian kelas dasar pemrograman web.", tags: ["Dicoding"], demo: "#" },
-    { title: "Sertifikat JavaScript", img: "", emoji: "🏅", g: ["#f59e0b", "#ef4444"], desc: "Sertifikat kelas JavaScript untuk pemula.", tags: ["Online Course"], demo: "#" },
-    { title: "Sertifikat UI/UX", img: "", emoji: "🎨", g: ["#a855f7", "#6366f1"], desc: "Sertifikat bootcamp desain antarmuka dan pengalaman pengguna.", tags: ["Bootcamp"], demo: "#" },
+  work: [
+    { title: "Supervisor Admin Penjualan", img: "", emoji: "📊", g: ["#2563eb", "#06b6d4"], desc: "PT Zunrock Jaya Berkah · Januari – November 2026. Mengawasi dan mengoordinasikan tim admin penjualan.", tags: ["Kepemimpinan", "Laporan Penjualan"],
+      points: ["Mengawasi dan mengoordinasikan pekerjaan tim admin penjualan", "Memeriksa ketepatan data pesanan, faktur, dan laporan penjualan", "Menyusun laporan penjualan berkala untuk atasan"] },
+    { title: "Staf Admin Penjualan", img: "", emoji: "🧾", g: ["#6366f1", "#8b5cf6"], desc: "PT Zunrock Jaya Berkah · April – Desember 2025. Input pesanan, faktur, dan rekap penjualan.", tags: ["Administrasi", "Faktur"],
+      points: ["Menginput pesanan dan membuat faktur penjualan", "Merekap data penjualan harian dan bulanan", "Berkoordinasi dengan tim sales dan gudang soal pengiriman barang"] },
+    { title: "Social Media Specialist", img: "", emoji: "📱", g: ["#ec4899", "#f59e0b"], desc: "Zaurost Fashion · Januari – Maret 2025. Mengelola akun media sosial dan konten promosi produk fashion.", tags: ["Media Sosial", "Konten"],
+      points: ["Mengelola akun media sosial perusahaan dan menyusun jadwal unggahan konten", "Membuat dan mengunggah konten promosi produk fashion", "Membalas komentar dan pesan dari calon pembeli"] },
+    { title: "Pengelola Warung Sembako & Agen BRILink", img: "", emoji: "🏪", g: ["#10b981", "#0ea5e9"], desc: "Usaha Keluarga, Tasikmalaya · 2021 – 2024. Operasional warung dan layanan transaksi BRILink.", tags: ["Ritel", "Keuangan", "Pelayanan"],
+      points: ["Mengelola operasional harian warung, termasuk stok barang, belanja ke pemasok, dan pencatatan penjualan", "Melayani transaksi BRILink: tarik tunai, setor tunai, transfer, dan pembayaran tagihan", "Mengelola kas harian dan memastikan saldo transaksi selalu sesuai", "Melayani pelanggan dengan cepat dan ramah"] },
   ],
 
-  awards: [
-    { title: "Juara Lomba Web Design", img: "", emoji: "🏆", g: ["#f59e0b", "#eab308"], desc: "Penghargaan juara pada kompetisi desain website tingkat kota.", tags: ["Kompetisi"], demo: "" },
-    { title: "Finalis Hackathon", img: "", emoji: "🚀", g: ["#2563eb", "#7c3aed"], desc: "Masuk babak final hackathon dengan solusi aplikasi untuk UMKM.", tags: ["Hackathon"], demo: "" },
+  skills: [
+    { title: "Administrasi & Pelaporan Penjualan", img: "", emoji: "📈", g: ["#2563eb", "#22d3ee"], desc: "Input pesanan, pembuatan faktur, rekap data, dan penyusunan laporan penjualan berkala.", tags: ["Administrasi"] },
+    { title: "Pengelolaan Media Sosial & Konten", img: "", emoji: "🎬", g: ["#ec4899", "#a855f7"], desc: "Menyusun jadwal unggahan, membuat konten promosi, dan berinteraksi dengan calon pembeli.", tags: ["Media Sosial"] },
+    { title: "Pengelolaan Kas & Transaksi Keuangan", img: "", emoji: "💰", g: ["#10b981", "#84cc16"], desc: "Mengelola kas harian dan transaksi BRILink dengan saldo yang selalu sesuai.", tags: ["Keuangan"] },
+    { title: "Pelayanan Pelanggan", img: "", emoji: "🤝", g: ["#f59e0b", "#ef4444"], desc: "Terbiasa melayani pelanggan dengan cepat, ramah, dan teliti.", tags: ["Pelayanan"] },
+    { title: "Kepemimpinan & Koordinasi Tim", img: "", emoji: "👥", g: ["#6366f1", "#2563eb"], desc: "Memimpin tim admin penjualan dan berkoordinasi dengan tim sales serta gudang.", tags: ["Kepemimpinan"] },
+    { title: "Bahasa", img: "", emoji: "🗣️", g: ["#0ea5e9", "#6366f1"], desc: "Bahasa Indonesia (aktif).", tags: ["Bahasa"] },
+  ],
+
+  achievements: [
+    { title: "Promosi menjadi Supervisor", img: "", emoji: "🏆", g: ["#f59e0b", "#eab308"], desc: "Dipromosikan dari Staf menjadi Supervisor Admin Penjualan di PT Zunrock Jaya Berkah dalam waktu kurang dari setahun.", tags: ["PT Zunrock Jaya Berkah", "2026"] },
+    { title: "Mengelola Usaha Ritel & Agen BRILink", img: "", emoji: "🏪", g: ["#10b981", "#06b6d4"], desc: "Mengelola operasional warung sembako dan layanan BRILink keluarga selama 2021 – 2024.", tags: ["Usaha Keluarga", "2021 – 2024"] },
   ],
 
   socials: [
-    { name: "Let's Connect", handle: "on LinkedIn", url: "#", color: "#0a66c2", icon: "M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.1zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.4H3.5V9h3.6v11.4z" },
-    { name: "Instagram", handle: "@username", url: "#", color: "linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)", icon: "M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM16.5 2h-9A5.5 5.5 0 0 0 2 7.5v9A5.5 5.5 0 0 0 7.5 22h9a5.5 5.5 0 0 0 5.5-5.5v-9A5.5 5.5 0 0 0 16.5 2zm3.7 14.5a3.7 3.7 0 0 1-3.7 3.7h-9a3.7 3.7 0 0 1-3.7-3.7v-9a3.7 3.7 0 0 1 3.7-3.7h9a3.7 3.7 0 0 1 3.7 3.7z" },
-    { name: "GitHub", handle: "@temiel33", url: "https://github.com/temiel33", color: "#111", icon: "M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.6 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z" },
-    { name: "TikTok", handle: "@username", url: "#", color: "#111", icon: "M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.7a5.8 5.8 0 1 0 5 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.3-1.6z" },
+    { name: "WhatsApp", handle: "0813-1344-2026", url: "https://wa.me/6281313442026", color: "#25d366", icon: "M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.3-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z" },
+    { name: "Email", handle: "thtemi666@gmail.com", url: "mailto:thtemi666@gmail.com", color: "#ea4335", icon: "M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v.4l-10 6.3L2 6.4zm0 2.8V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8.8l-10 6.3z" },
+    { name: "Lokasi", handle: "Tasikmalaya, Jawa Barat", url: "https://www.google.com/maps/search/Tasikmalaya,+Jawa+Barat", color: "#2563eb", icon: "M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" },
   ],
 };
 
@@ -127,7 +143,7 @@ function renderTimeline(el, items) {
         <div class="tl-top">
           <span class="tl-logo">${it.logo ? `<img src="${esc(it.logo)}" alt="">` : esc(initials(it.org))}</span>
           <span class="tl-org">${esc(it.org)}</span>
-          <span class="chip">${esc(it.date)}</span>
+          ${it.date ? `<span class="chip">${esc(it.date)}</span>` : ""}
         </div>
         <h4 class="tl-role">${esc(it.role)}</h4>
         <div class="tl-meta"><span>${esc(it.sub)}</span>•<span class="tag-box">${esc(it.tag)}</span></div>
@@ -151,8 +167,7 @@ function updateTimelines() {
 }
 
 /* ---------- Folder ---------- */
-const FOLDERS = [["projects", "Projects"], ["certificates", "Certificates"], ["awards", "Awards"]];
-$("#folders").innerHTML = FOLDERS.map(([key, label]) => {
+$("#folders").innerHTML = DATA.tabs.map(({ key, label }) => {
   const list = DATA[key];
   const papers = [0, 1, 2].map((k) => { const it = list[k % list.length] || { g: ["#555", "#333"] };
     return `<span class="paper" style="background:${it.img ? `url('${esc(it.img)}') center/cover` : `linear-gradient(135deg,${it.g[0]},${it.g[1]})`}"></span>`; }).join("");
@@ -169,7 +184,8 @@ $$(".folder").forEach((f) => {
 
 /* ---------- Portofolio tabs + carousel ---------- */
 const track = $("#track");
-let currentTab = "projects";
+$("#tabs").innerHTML = DATA.tabs.map((t) => `<button class="tab" data-tab="${t.key}" role="tab"><svg viewBox="0 0 24 24">${t.icon}</svg>${esc(t.label)}</button>`).join("");
+let currentTab = DATA.tabs[0].key;
 const ext = '<svg viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>';
 const arrow = '<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 const thumb = (it) => it.img ? `<img src="${esc(it.img)}" alt="${esc(it.title)}" loading="lazy">` : esc(it.emoji || "✨");
@@ -185,13 +201,13 @@ function setTab(tab) {
       <p>${esc(it.desc)}</p>
       <div class="pcard-actions">
         <button class="btn btn-blue" data-detail="${i}">Details ${arrow}</button>
-        ${it.demo ? `<a class="btn btn-soft" href="${esc(it.demo)}" target="_blank" rel="noopener">${tab === "projects" ? "Live Demo" : "Lihat"} ${ext}</a>` : ""}
+        ${it.demo ? `<a class="btn btn-soft" href="${esc(it.demo)}" target="_blank" rel="noopener">${esc(it.linkLabel || "Lihat")} ${ext}</a>` : ""}
       </div>
     </article>`).join("") : `<p class="empty">Belum ada data.</p>`;
   track.scrollLeft = 0;
 }
 $$(".tab").forEach((b) => b.addEventListener("click", () => setTab(b.dataset.tab)));
-setTab("projects");
+setTab(currentTab);
 
 const scrollByCard = (dir) => { const card = $(".pcard", track); track.scrollBy({ left: dir * ((card?.offsetWidth || 400) + 32) }); };
 $("#prevBtn").addEventListener("click", () => scrollByCard(-1));
@@ -205,9 +221,10 @@ track.addEventListener("click", (e) => {
   const img = $("#modalImg"); img.style.setProperty("--g1", it.g[0]); img.style.setProperty("--g2", it.g[1]); img.innerHTML = thumb(it);
   $("#modalTitle").textContent = it.title;
   $("#modalDesc").textContent = it.desc;
+  $("#modalPoints").innerHTML = (it.points || []).map((p) => `<li>${esc(p)}</li>`).join("");
   $("#modalTags").innerHTML = (it.tags || []).map((t) => `<span>${esc(t)}</span>`).join("");
   $("#modalActions").innerHTML =
-    (it.demo ? `<a class="btn btn-blue" href="${esc(it.demo)}" target="_blank" rel="noopener">${currentTab === "projects" ? "Live Demo" : "Lihat"} ${ext}</a>` : "") +
+    (it.demo ? `<a class="btn btn-blue" href="${esc(it.demo)}" target="_blank" rel="noopener">${esc(it.linkLabel || "Lihat")} ${ext}</a>` : "") +
     (it.code ? `<a class="btn btn-soft" href="${esc(it.code)}" target="_blank" rel="noopener">Source Code ${ext}</a>` : "");
   modal.classList.add("open"); modal.setAttribute("aria-hidden", "false"); $("#modalClose").focus();
 });
@@ -339,6 +356,7 @@ const io = new IntersectionObserver((entries) => entries.forEach((en) => {
 }), { threshold: 0.12 });
 $$(".reveal").forEach((el) => io.observe(el));
 
+if (DATA.cv) $("#cvBtn").href = DATA.cv; else $("#cvBtn").remove();
 $("#year").textContent = new Date().getFullYear();
 document.fonts?.ready.then(() => { activeId = ""; onScroll(); });
 onScroll();

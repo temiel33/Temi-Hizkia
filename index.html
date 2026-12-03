@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Temi Hizkia | Portofolio</title>
-  <meta name="description" content="Portofolio Temi Hizkia" />
+  <meta name="description" content="Portofolio Temi Hizkia — Admin Penjualan, Media Sosial, dan Pengelolaan Usaha Ritel dari Tasikmalaya" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -70,7 +70,7 @@
       <div class="intro-left reveal">
         <p class="hi">Hi, I'm</p>
         <h3 class="name">Temi<br />Hizkia</h3>
-        <a href="#" class="btn btn-blue">
+        <a href="#" class="btn btn-blue" id="cvBtn" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8"/></svg>
           View CV
         </a>
@@ -81,12 +81,14 @@
       </div>
       <div class="intro-right reveal">
         <p>
-          Saya seorang pelajar dan pengembang yang berfokus membangun teknologi yang tidak hanya
-          fungsional, tetapi juga menghadirkan pengalaman digital yang menarik dan berdampak.
+          Berpengalaman di bidang administrasi penjualan, media sosial, dan pengelolaan usaha ritel
+          sejak 2021. Dipromosikan dari Staf menjadi Supervisor Admin Penjualan dalam waktu kurang dari
+          setahun. Teliti mengelola data dan keuangan, terbiasa melayani pelanggan, serta mampu memimpin
+          dan bekerja sama dalam tim.
         </p>
         <a href="#portfolio" class="btn btn-blue">
-          <svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
-          View Projects
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          Lihat Pengalaman
         </a>
       </div>
     </div>
@@ -115,17 +117,7 @@
   <!-- ========== PORTFOLIO ========== -->
   <section class="portfolio light topo" id="portfolio" data-section="portfolio">
     <h2 class="section-title reveal">Portofolio</h2>
-    <div class="tabs reveal" id="tabs" role="tablist">
-      <button class="tab active" data-tab="projects" role="tab">
-        <svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Projects
-      </button>
-      <button class="tab" data-tab="certificates" role="tab">
-        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg>Certificates
-      </button>
-      <button class="tab" data-tab="awards" role="tab">
-        <svg viewBox="0 0 24 24"><path d="M6 9H4a2 2 0 0 1 0-4h2M18 9h2a2 2 0 0 0 0-4h-2M6 3h12v6a6 6 0 0 1-12 0zM12 15v4M8 22h8M9 19h6"/></svg>Awards
-      </button>
-    </div>
+    <div class="tabs reveal" id="tabs" role="tablist"></div>
     <div class="carousel reveal">
       <button class="car-btn prev" id="prevBtn" aria-label="Sebelumnya"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
       <div class="track" id="track"></div>
@@ -191,6 +183,7 @@
       <div class="modal-img" id="modalImg"></div>
       <h3 id="modalTitle"></h3>
       <p id="modalDesc" class="muted"></p>
+      <ul class="modal-points" id="modalPoints"></ul>
       <div class="tags" id="modalTags"></div>
       <div class="modal-actions" id="modalActions"></div>
     </div>

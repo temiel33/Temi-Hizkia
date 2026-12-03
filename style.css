@@ -252,6 +252,8 @@ body.nav-light .nav a.active { color: #fff; }
 .modal-img img { width: 100%; height: 100%; object-fit: cover; }
 .modal-box h3 { font-size: 1.5rem; margin: 22px 0 10px; }
 .modal-box p { line-height: 1.7; }
+.modal-points { margin: 14px 0 0 20px; color: #374151; line-height: 1.7; }
+.modal-points:empty { display: none; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
 .tags span { background: var(--blue-soft); color: var(--blue); font-size: .8rem; font-weight: 600; padding: 5px 12px; border-radius: 999px; }
 .modal-actions { display: flex; gap: 12px; flex-wrap: wrap; }
