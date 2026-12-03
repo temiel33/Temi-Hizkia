@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temi Hizkia | Portofolio</title>
+  <meta name="description" content="Portofolio Temi Hizkia — Supervisor Admin Penjualan dari Tasikmalaya" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========== NAVBAR (pill mengambang + maskot) ========== -->
+  <header class="nav-wrap">
+    <nav class="nav" id="nav">
+      <div class="mascot" id="mascot" aria-hidden="true">
+        <span class="thread"></span>
+        <div class="spider">
+          <svg class="legs" viewBox="0 0 76 40" aria-hidden="true">
+            <g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <path class="lg l1" d="M24 14 Q12 4 4 10"/><path class="lg l2" d="M23 19 Q10 14 2 20"/>
+              <path class="lg l3" d="M23 24 Q10 26 4 34"/><path class="lg l4" d="M25 28 Q16 34 12 40"/>
+              <path class="lg r1" d="M52 14 Q64 4 72 10"/><path class="lg r2" d="M53 19 Q66 14 74 20"/>
+              <path class="lg r3" d="M53 24 Q66 26 72 34"/><path class="lg r4" d="M51 28 Q60 34 64 40"/>
+            </g>
+          </svg>
+          <div class="mascot-face"><span class="eye"><i></i></span><span class="eye"><i></i></span><span class="mouth"></span></div>
+        </div>
+      </div>
+      <span class="nav-pill" id="navPill"></span>
+      <a href="#home" data-target="home">Home</a>
+      <a href="#about" data-target="about">About</a>
+      <a href="#portfolio" data-target="portfolio">Portfolio</a>
+      <a href="#contact" data-target="contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ========== HOME ========== -->
+  <section class="hero spidey light" id="home" data-section="home">
+    <div class="hero-bg" id="heroBg" aria-hidden="true">
+      <span class="spidey-band"></span>
+      <svg class="spidey-web" viewBox="0 0 200 200" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M0 0 L200 200 M0 0 L200 90 M0 0 L90 200 M0 0 L200 0 M0 0 L0 200"/>
+          <path d="M40 0 Q34 20 0 40 M80 0 Q66 44 0 80 M125 0 Q102 70 0 125 M170 0 Q140 95 0 170"/>
+        </g>
+      </svg>
+      <svg class="spidey-web right" viewBox="0 0 200 200" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M0 0 L200 200 M0 0 L200 90 M0 0 L90 200 M0 0 L200 0 M0 0 L0 200"/>
+          <path d="M40 0 Q34 20 0 40 M80 0 Q66 44 0 80 M125 0 Q102 70 0 125 M170 0 Q140 95 0 170"/>
+        </g>
+      </svg>
+      <img class="spidey-img" src="assets/hero-temi.jpg" alt="Temi Hizkia" width="1300" height="1838" fetchpriority="high" />
+      <span class="halftone"></span>
+    </div>
+    <div class="hero-content">
+      <p class="hero-small reveal">WELCOME TO MY</p>
+      <h1 class="hero-title reveal" data-text="PORTOFOLIO">PORTOFOLIO</h1>
+      <a href="#about" class="scroll-hint reveal" aria-label="Scroll ke bawah"><span></span></a>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about dark topo" id="about" data-section="about">
+    <h2 class="about-heading reveal">About Me</h2>
+
+    <div class="intro">
+      <div class="intro-left reveal">
+        <p class="hi">Hi, I'm</p>
+        <h3 class="name">Temi<br />Hizkia</h3>
+        <p class="role">Supervisor Admin Penjualan</p>
+        <a href="#" class="btn btn-blue" id="cvBtn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8"/></svg>
+          View CV
+        </a>
+      </div>
+      <div class="intro-photo reveal">
+        <img class="photo-arch" src="assets/profile.jpg" alt="Foto Temi Hizkia" width="900" height="1200" />
+      </div>
+      <div class="intro-right reveal">
+        <p>
+          Berpengalaman dalam administrasi penjualan, media sosial, dan pengelolaan usaha ritel sejak 2021.
+          Dipromosikan dari staf menjadi supervisor dalam 9 bulan. Menangani 8 pesanan event olahraga
+          dengan total 34.500 unit, termasuk satu pesanan sebesar 25.000 unit.
+        </p>
+        <a href="#portfolio" class="btn btn-blue">
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          Lihat Pengalaman
+        </a>
+      </div>
+    </div>
+
+    <div class="journey">
+      <div class="journey-col reveal">
+        <h3>Education</h3>
+        <ol class="timeline" id="educationList"></ol>
+      </div>
+      <div class="journey-col reveal">
+        <h3>Experience</h3>
+        <ol class="timeline" id="experienceList"></ol>
+      </div>
+    </div>
+
+    <div class="folders" id="folders"></div>
+  </section>
+
+  <!-- ========== TEKS BESAR "PORTOFOLIO" (efek scroll) ========== -->
+  <section class="bigtext topo" id="bigtext" data-section="portfolio">
+    <div class="bigtext-sticky">
+      <h2 class="bigtext-word" id="bigWord">PORTOFOLIO</h2>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section class="portfolio light topo" id="portfolio" data-section="portfolio">
+    <h2 class="section-title reveal">Portofolio</h2>
+    <div class="tabs reveal" id="tabs" role="tablist"></div>
+    <div class="carousel reveal">
+      <button class="car-btn prev" id="prevBtn" aria-label="Sebelumnya"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <div class="track" id="track"></div>
+      <button class="car-btn next" id="nextBtn" aria-label="Berikutnya"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <h3 class="gallery-title reveal">Di Balik Layar</h3>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact light topo" id="contact" data-section="contact">
+    <h2 class="section-title reveal">Hubungi Saya</h2>
+    <div class="contact-grid">
+      <div class="card contact-card reveal">
+        <h3 class="blue-title">Hubungi</h3>
+        <p class="muted">Ada yang mau didiskusikan? Langsung kirim pesan aja ya..!</p>
+        <form id="contactForm" class="form">
+          <label class="field"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><input name="name" placeholder="Nama Anda" required /></label>
+          <label class="field"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><input name="email" type="email" placeholder="Email Anda" required /></label>
+          <label class="field area"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><textarea name="message" rows="5" placeholder="Pesan Anda" required></textarea></label>
+          <button class="btn btn-blue full" type="submit">
+            <svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>Kirim Pesan
+          </button>
+        </form>
+
+        <h3 class="find-title">Find Me</h3>
+        <ul class="socials" id="socials"></ul>
+        <img class="contact-photo" src="assets/contact.jpg" alt="Temi Hizkia" loading="lazy" width="900" height="900" />
+      </div>
+
+      <div class="comments-col">
+        <div class="card reveal">
+          <div class="card-head"><span class="icon-box"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><h3>Tulis Komentar</h3></div>
+          <form id="commentForm" class="form stacked">
+            <label>Nama<input name="name" placeholder="Masukkan nama kamu" maxlength="40" required /></label>
+            <label>Komentar<textarea name="text" rows="4" placeholder="Tulis komentar kamu di sini..." maxlength="500" required></textarea></label>
+            <label><span>Foto Profil <span class="opt">(opsional)</span></span>
+              <span class="file-drop" id="fileDrop">
+                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+                <span id="fileName">Choose Profile Photo</span>
+                <input type="file" name="photo" accept="image/*" id="photoInput" />
+              </span>
+              <small class="muted">Max file size: 5MB</small>
+            </label>
+            <button class="btn btn-blue full" type="submit">
+              <svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>Kirim Komentar
+            </button>
+          </form>
+        </div>
+        <div class="card reveal">
+          <div class="card-head"><span class="icon-box"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><h3>Komentar <span class="count" id="commentCount">(0)</span></h3></div>
+          <ul class="comment-list" id="commentList"></ul>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">© <span id="year"></span> <strong>Temi Hizkia</strong>. All Rights Reserved.</footer>
+  </section>
+
+  <!-- ========== MODAL DETAIL ========== -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Tutup">×</button>
+      <div class="modal-img" id="modalImg"></div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc" class="muted"></p>
+      <ul class="modal-points" id="modalPoints"></ul>
+      <div class="tags" id="modalTags"></div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
