@@ -59,7 +59,7 @@ const DATA = {
   ],
 
   achievements: [
-    { title: "Promosi menjadi Supervisor dalam 9 Bulan", img: "", emoji: "🚀", g: ["#f59e0b", "#eab308"], desc: "Dipromosikan dari Staf menjadi Supervisor Admin Penjualan di PT Zunrock Jaya Berkah dalam 9 bulan.", tags: ["PT Zunrock Jaya Berkah"] },
+    { title: "Promosi menjadi Supervisor dalam 9 Bulan", img: "assets/ach-spv.jpg", pos: "50% 50%", emoji: "🚀", g: ["#f59e0b", "#eab308"], desc: "Dipromosikan dari Staf menjadi Supervisor Admin Penjualan di PT Zunrock Jaya Berkah dalam 9 bulan.", tags: ["PT Zunrock Jaya Berkah"] },
     { title: "8 Pesanan Event · 34.500 Unit", img: "assets/g-packing.jpg", pos: "60% 30%", emoji: "📦", g: ["#2563eb", "#06b6d4"], desc: "Menangani 8 pesanan event olahraga dengan total 34.500 unit, termasuk satu pesanan sebesar 25.000 unit.", tags: ["2025 – 2026"] },
     { title: "Video Promosi 2,3 Juta Tayangan", img: "assets/ach-video.jpg", pos: "50% 68%", emoji: "🎥", g: ["#ec4899", "#f43f5e"], desc: "Membuat video promosi produk fashion untuk Zaurost Fashion yang meraih 2,3 juta tayangan.", tags: ["Zaurost Fashion", "2025"], demo: "https://vt.tiktok.com/ZSsbX3h6P/", linkLabel: "Lihat Video" },
   ],
