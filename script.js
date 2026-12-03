@@ -286,6 +286,7 @@ function moveNav(id) {
   navLinks.forEach((a) => a.classList.toggle("active", a === link));
   pill.style.left = link.offsetLeft + "px"; pill.style.width = link.offsetWidth + "px";
   mascot.style.left = link.offsetLeft + link.offsetWidth / 2 - 20 + "px";
+  mascot.classList.remove("moving"); void mascot.offsetWidth; mascot.classList.add("moving");
 }
 window.addEventListener("resize", () => { const id = activeId; activeId = ""; moveNav(id || "home"); });
 
