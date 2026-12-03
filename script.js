@@ -33,7 +33,7 @@ const DATA = {
       points: ["Memimpin dan mengoordinasikan tim admin penjualan beranggotakan 4 orang", "Mengelola pesanan event sejak pencatatan dan pembuatan faktur hingga koordinasi pengiriman", "Memeriksa data pesanan, faktur, dan laporan penjualan serta menyusun laporan berkala untuk atasan", "Pesanan event: PORSENIJAR Sidrap PGRI Sulsel 2026, BTN Fatmawati Run 2026, Moluccas Finrun 2026, Aslah Fit Run 2026 — total 27.500 unit"] },
     { title: "Staf Admin Penjualan", img: "", emoji: "🧾", g: ["#6366f1", "#8b5cf6"], desc: "PT Zunrock Jaya Berkah, Bandung · April – Desember 2025. Pencatatan pesanan, faktur, rekap penjualan, dan 4 pesanan event (7.000 unit).", tags: ["Administrasi", "Faktur"],
       points: ["Mencatat pesanan, membuat faktur, dan merekap penjualan harian serta bulanan", "Berkoordinasi dengan tim penjualan dan gudang untuk pengiriman barang", "Pesanan event: HUT PGRI Sidrap 2025, Porprov Manado Juara 2025, Kemenperin Porya Festival 2025, Atta Halilintar edisi 17 Agustus 2025 — total 7.000 unit"] },
-    { title: "Social Media Specialist (Freelance)", img: "", emoji: "📱", g: ["#ec4899", "#f59e0b"], desc: "Zaurost Fashion · Januari – Maret 2025. Membuat video promosi produk fashion yang meraih 2,3 juta tayangan.", tags: ["Media Sosial", "Video", "Konten"],
+    { title: "Social Media Specialist (Freelance)", img: "", emoji: "📱", g: ["#ec4899", "#f59e0b"], desc: "Zaurost Fashion · Januari – Maret 2025. Membuat video promosi produk fashion yang meraih 2,3 juta tayangan.", tags: ["Media Sosial", "Video", "Konten"], demo: "https://vt.tiktok.com/ZSsbX3h6P/", linkLabel: "Lihat Video",
       points: ["Membuat video promosi produk fashion yang meraih 2,3 juta tayangan", "Mengelola akun media sosial, menyusun jadwal konten, dan mengunggah materi promosi", "Menjawab komentar dan pesan dari calon pembeli"] },
     { title: "Warung Sembako & Agen BRILink", img: "", emoji: "🏪", g: ["#10b981", "#0ea5e9"], desc: "Pengelola usaha keluarga, Tasikmalaya · 2021 – 2024. Operasional warung dan layanan transaksi BRILink.", tags: ["Ritel", "Keuangan", "Pelayanan"],
       points: ["Mengelola stok, berbelanja ke pemasok, dan mencatat penjualan harian", "Melayani pelanggan untuk tarik tunai, setor tunai, transfer, dan pembayaran tagihan", "Mengelola kas harian dan mencocokkan saldo dengan catatan transaksi"] },
@@ -61,7 +61,7 @@ const DATA = {
   achievements: [
     { title: "Promosi menjadi Supervisor dalam 9 Bulan", img: "", emoji: "🚀", g: ["#f59e0b", "#eab308"], desc: "Dipromosikan dari Staf menjadi Supervisor Admin Penjualan di PT Zunrock Jaya Berkah dalam 9 bulan.", tags: ["PT Zunrock Jaya Berkah"] },
     { title: "8 Pesanan Event · 34.500 Unit", img: "", emoji: "📦", g: ["#2563eb", "#06b6d4"], desc: "Menangani 8 pesanan event olahraga dengan total 34.500 unit, termasuk satu pesanan sebesar 25.000 unit.", tags: ["2025 – 2026"] },
-    { title: "Video Promosi 2,3 Juta Tayangan", img: "", emoji: "🎥", g: ["#ec4899", "#f43f5e"], desc: "Membuat video promosi produk fashion untuk Zaurost Fashion yang meraih 2,3 juta tayangan.", tags: ["Zaurost Fashion", "2025"] },
+    { title: "Video Promosi 2,3 Juta Tayangan", img: "", emoji: "🎥", g: ["#ec4899", "#f43f5e"], desc: "Membuat video promosi produk fashion untuk Zaurost Fashion yang meraih 2,3 juta tayangan.", tags: ["Zaurost Fashion", "2025"], demo: "https://vt.tiktok.com/ZSsbX3h6P/", linkLabel: "Lihat Video" },
   ],
 
   socials: [
