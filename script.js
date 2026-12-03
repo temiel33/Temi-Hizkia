@@ -54,7 +54,7 @@ const DATA = {
     { title: "Administrasi", img: "assets/sk-admin.jpg", pos: "50% 80%", emoji: "📈", g: ["#2563eb", "#22d3ee"], desc: "Administrasi dan pelaporan penjualan, pengelolaan kas dan transaksi keuangan, serta pelayanan pelanggan.", tags: ["Penjualan", "Keuangan", "Pelayanan"] },
     { title: "Kepemimpinan", img: "", emoji: "👥", g: ["#6366f1", "#2563eb"], desc: "Memimpin dan mengoordinasikan tim admin penjualan.", tags: ["Tim 4 orang"] },
     { title: "Konten & Teknologi", img: "assets/sk-konten.jpg", pos: "50% 36%", emoji: "🎬", g: ["#ec4899", "#a855f7"], desc: "Pengelolaan media sosial dan pembuatan konten. Pemanfaatan AI untuk membuat aplikasi dan situs web, menyusun konten, dan mengolah data.", tags: ["Media Sosial", "AI"] },
-    { title: "Perangkat Lunak", img: "", emoji: "💻", g: ["#10b981", "#84cc16"], desc: "Microsoft Excel, Microsoft Word, Google Sheets, Canva, CapCut, dan CorelDRAW.", tags: ["Excel", "Word", "Google Sheets", "Canva", "CapCut", "CorelDRAW"] },
+    { title: "Perangkat Lunak", img: "assets/sk-software.jpg", pos: "50% 62%", emoji: "💻", g: ["#10b981", "#84cc16"], desc: "Microsoft Excel, Microsoft Word, Google Sheets, Canva, CapCut, dan CorelDRAW.", tags: ["Excel", "Word", "Google Sheets", "Canva", "CapCut", "CorelDRAW"] },
     { title: "Bahasa", img: "", emoji: "🗣️", g: ["#0ea5e9", "#6366f1"], desc: "Bahasa Indonesia dan Sunda.", tags: ["Indonesia", "Sunda"] },
   ],
 
