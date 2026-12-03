@@ -8,9 +8,9 @@ const DATA = {
   cv: "assets/CV_Temi_Hizkia.pdf", // link CV. Kosong = tombol "View CV" disembunyikan.
 
   education: [
-    { org: "SMK MJPS 1 Tasikmalaya", logo: "", date: "Lulus 2021", role: "Teknik Kendaraan Ringan (TKR)", sub: "Tasikmalaya", tag: "SMK" },
-    { org: "SMP Negeri 6 Tasikmalaya", logo: "", date: "Lulus 2018", role: "Sekolah Menengah Pertama", sub: "Tasikmalaya", tag: "SMP" },
-    { org: "SD Negeri Lewo 2 Tasikmalaya", logo: "", date: "Lulus 2015", role: "Sekolah Dasar", sub: "Tasikmalaya", tag: "SD" },
+    { org: "SMK MJPS 1 Tasikmalaya", logo: "assets/logo-smk-mjps1.png", date: "Lulus 2021", role: "Teknik Kendaraan Ringan (TKR)", sub: "Tasikmalaya", tag: "SMK" },
+    { org: "SMP Negeri 6 Tasikmalaya", logo: "assets/logo-smpn6.png", date: "Lulus 2018", role: "Sekolah Menengah Pertama", sub: "Tasikmalaya", tag: "SMP" },
+    { org: "SD Negeri Lewo 2 Tasikmalaya", logo: "assets/logo-sd-lewo.png", date: "Lulus 2015", role: "Sekolah Dasar", sub: "Tasikmalaya", tag: "SD" },
   ],
 
   experience: [
