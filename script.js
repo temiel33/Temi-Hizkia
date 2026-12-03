@@ -44,7 +44,7 @@ const DATA = {
     { title: "BTN Fatmawati Fun Run 2026", img: "assets/ev-fatmawati.jpg", pos: "50% 14%", emoji: "🏃", g: ["#0ea5e9", "#22d3ee"], desc: "1.000 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "1.000 paket", "Supervisor"] },
     { title: "Moluccas Fin Run 2026", img: "assets/ev-moluccas.jpg", pos: "50% 58%", emoji: "🏅", g: ["#10b981", "#06b6d4"], desc: "1.000 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "1.000 paket", "Supervisor"] },
     { title: "Aslah Fit Run 2026", img: "assets/g-aslah.jpg", pos: "40% 35%", emoji: "👟", g: ["#f59e0b", "#ef4444"], desc: "500 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "500 paket", "Supervisor"] },
-    { title: "HUT PGRI Sidrap 2025", img: "", emoji: "👕", g: ["#6366f1", "#ec4899"], desc: "4.500 jersey.", tags: ["2025", "4.500 unit", "Staf Admin"] },
+    { title: "HUT PGRI Sidrap 2025", img: "assets/ev-hut-pgri.jpg", pos: "50% 45%", emoji: "👕", g: ["#6366f1", "#ec4899"], desc: "4.500 jersey.", tags: ["2025", "4.500 unit", "Staf Admin"] },
     { title: "Porprov Manado Juara 2025", img: "assets/ev-porprov.jpg", pos: "50% 40%", emoji: "🥇", g: ["#ef4444", "#f97316"], desc: "1.400 setelan training.", tags: ["2025", "1.400 unit", "Staf Admin"] },
     { title: "Kemenperin Porya Festival 2025", img: "", emoji: "🎽", g: ["#14b8a6", "#3b82f6"], desc: "1.000 medali dan jersey.", tags: ["2025", "1.000 unit", "Staf Admin"] },
     { title: "Atta Halilintar edisi 17 Agustus 2025", img: "", emoji: "🇮🇩", g: ["#dc2626", "#f43f5e"], desc: "100 jersey custom.", tags: ["2025", "100 unit", "Staf Admin"] },
