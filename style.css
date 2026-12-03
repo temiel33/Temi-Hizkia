@@ -78,10 +78,10 @@ body.nav-light .nav a.active { color: #fff; }
 .spidey-web.right { left: auto; right: 0; transform: scaleX(-1); }
 
 .hero-content { position: relative; text-align: center; padding: 0 16px 9vh; }
-.hero-small { letter-spacing: .5em; font-weight: 800; font-size: clamp(.8rem, 2vw, 1.1rem); color: #0a0a0a; }
-.hero-title { position: relative; font-size: clamp(3rem, 12vw, 9rem); font-weight: 900; letter-spacing: -.03em; line-height: 1; color: #0a0a0a;
-  text-shadow: -4px 0 0 #00d2ff, 4px 0 0 var(--spidey-red, #ed1e24); }
-.hero-title::after { content: attr(data-text); position: absolute; inset: 0; color: #fff; -webkit-text-stroke: 2px #0a0a0a; clip-path: inset(0 0 100% 0); animation: glitch 4s steps(1) infinite; text-shadow: none; }
+.hero-small { display: inline-block; letter-spacing: .5em; font-weight: 800; font-size: clamp(.75rem, 2vw, 1rem); color: #fff; background: #0a0a0a; padding: 6px 10px 6px calc(10px + .5em); margin-bottom: 10px; transform: rotate(-2deg); box-shadow: 4px 4px 0 var(--spidey-red, #ed1e24); }
+.hero-title { position: relative; font-size: clamp(3rem, 12vw, 9rem); font-weight: 900; letter-spacing: -.03em; line-height: 1; color: #fff; -webkit-text-stroke: 3px #0a0a0a; paint-order: stroke fill;
+  text-shadow: -5px 0 0 #00d2ff, 5px 0 0 var(--spidey-red, #ed1e24); }
+.hero-title::after { content: attr(data-text); position: absolute; inset: 0; color: #0a0a0a; -webkit-text-stroke: 2px #fff; clip-path: inset(0 0 100% 0); animation: glitch 4s steps(1) infinite; text-shadow: none; }
 @keyframes glitch { 0%, 88%, 100% { clip-path: inset(0 0 100% 0); transform: none; } 90% { clip-path: inset(15% 0 55% 0); transform: translateX(-6px); } 93% { clip-path: inset(60% 0 10% 0); transform: translateX(6px); } 96% { clip-path: inset(35% 0 40% 0); transform: translateX(-3px); } }
 .scroll-hint { display: inline-block; margin-top: 28px; width: 26px; height: 42px; border: 2px solid #0a0a0a; border-radius: 14px; position: relative; background: rgba(255,255,255,.7); }
 .scroll-hint span { position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; background: var(--spidey-red, #ed1e24); border-radius: 2px; transform: translateX(-50%); animation: wheel 1.6s infinite; }
