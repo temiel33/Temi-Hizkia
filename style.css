@@ -223,7 +223,7 @@ body:not(.nav-light) .thread { background: linear-gradient(to top, rgba(255,255,
 /* ================= CONTACT ================= */
 .contact { padding: 160px 8% 0; }
 .contact .section-title { margin-bottom: 50px; }
-.contact-grid { display: grid; grid-template-columns: 370px 1fr; gap: 32px; max-width: 1060px; margin: 0 auto; align-items: start; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 460px); justify-content: center; gap: 32px; max-width: 1060px; margin: 0 auto; align-items: start; }
 .card { background: #fff; border-radius: var(--radius); padding: 40px; box-shadow: 0 20px 50px rgba(0,0,0,.1); color: #111; }
 .comments-col { display: flex; flex-direction: column; gap: 32px; }
 .blue-title { color: var(--blue); font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
