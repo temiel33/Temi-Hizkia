@@ -14,8 +14,8 @@ const DATA = {
   ],
 
   experience: [
-    { org: "PT Zunrock Jaya Berkah", logo: "", date: "Jan – Nov 2026", role: "Supervisor Admin Penjualan", sub: "Bandung", tag: "Supervisor" },
-    { org: "PT Zunrock Jaya Berkah", logo: "", date: "Apr – Des 2025", role: "Staf Admin Penjualan", sub: "Bandung", tag: "Admin" },
+    { org: "PT Zunrock Jaya Berkah", logo: "assets/logo-zunrock.png", date: "Jan – Nov 2026", role: "Supervisor Admin Penjualan", sub: "Bandung", tag: "Supervisor" },
+    { org: "PT Zunrock Jaya Berkah", logo: "assets/logo-zunrock.png", date: "Apr – Des 2025", role: "Staf Admin Penjualan", sub: "Bandung", tag: "Admin" },
     { org: "Zaurost Fashion", logo: "", date: "Jan – Mar 2025", role: "Social Media Specialist", sub: "Media Sosial", tag: "Freelance" },
     { org: "Warung Sembako & Agen BRILink", logo: "", date: "2021 – 2024", role: "Pengelola Usaha Keluarga", sub: "Tasikmalaya", tag: "Ritel" },
   ],
