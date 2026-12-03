@@ -27,37 +27,27 @@
   </header>
 
   <!-- ========== HOME ========== -->
-  <section class="hero dark" id="home" data-section="home">
-    <!-- Ganti latar dengan foto Anda: tambahkan style="background-image:url('assets/hero.jpg')" pada .hero-bg -->
-    <div class="hero-bg" id="heroBg">
-      <svg class="hero-scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#0b1a3a"/><stop offset=".55" stop-color="#3b5a8c"/><stop offset="1" stop-color="#9fb7d6"/>
-          </linearGradient>
-          <radialGradient id="moon" cx=".5" cy=".5" r=".5">
-            <stop offset="0" stop-color="#fffbe8"/><stop offset=".25" stop-color="#fff3c4" stop-opacity=".9"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/>
-          </radialGradient>
-          <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#e9eef6"/><stop offset=".35" stop-color="#8ea3c0"/><stop offset="1" stop-color="#2b3b57"/>
-          </linearGradient>
-          <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-            <stop offset=".6" stop-color="#050510" stop-opacity="0"/><stop offset="1" stop-color="#050510"/>
-          </linearGradient>
-        </defs>
-        <rect width="1440" height="900" fill="url(#sky)"/>
-        <g id="stars" fill="#fff"></g>
-        <circle class="moon" cx="720" cy="300" r="140" fill="url(#moon)"/>
-        <path d="M0 700 L250 520 L420 600 L560 430 L720 330 L860 410 L980 380 L1150 520 L1300 470 L1440 560 L1440 900 L0 900Z" fill="url(#mtn)" opacity=".95"/>
-        <path d="M0 760 L200 650 L380 720 L560 620 L760 700 L960 610 L1160 690 L1440 620 L1440 900 L0 900Z" fill="#1d2a40"/>
-        <g id="treesBack" fill="#13261f" opacity=".85"></g>
-        <g id="treesFront" fill="#08140e"></g>
-        <rect width="1440" height="900" fill="url(#fade)"/>
+  <section class="hero spidey light" id="home" data-section="home">
+    <div class="hero-bg" id="heroBg" aria-hidden="true">
+      <span class="spidey-band"></span>
+      <svg class="spidey-web" viewBox="0 0 200 200" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M0 0 L200 200 M0 0 L200 90 M0 0 L90 200 M0 0 L200 0 M0 0 L0 200"/>
+          <path d="M40 0 Q34 20 0 40 M80 0 Q66 44 0 80 M125 0 Q102 70 0 125 M170 0 Q140 95 0 170"/>
+        </g>
       </svg>
+      <svg class="spidey-web right" viewBox="0 0 200 200" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M0 0 L200 200 M0 0 L200 90 M0 0 L90 200 M0 0 L200 0 M0 0 L0 200"/>
+          <path d="M40 0 Q34 20 0 40 M80 0 Q66 44 0 80 M125 0 Q102 70 0 125 M170 0 Q140 95 0 170"/>
+        </g>
+      </svg>
+      <img class="spidey-img" src="assets/hero-spiderman.jpg" alt="" width="1300" height="1838" fetchpriority="high" />
+      <span class="halftone"></span>
     </div>
     <div class="hero-content">
       <p class="hero-small reveal">WELCOME TO MY</p>
-      <h1 class="hero-title reveal">PORTOFOLIO</h1>
+      <h1 class="hero-title reveal" data-text="PORTOFOLIO">PORTOFOLIO</h1>
       <a href="#about" class="scroll-hint reveal" aria-label="Scroll ke bawah"><span></span></a>
     </div>
   </section>

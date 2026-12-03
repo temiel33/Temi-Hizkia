@@ -67,7 +67,7 @@ const DATA = {
   socials: [
     { name: "WhatsApp", handle: "0813-1344-2026", url: "https://wa.me/6281313442026", color: "#25d366", icon: "M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.3-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z" },
     { name: "Email", handle: "thtemi666@gmail.com", url: "mailto:thtemi666@gmail.com", color: "#ea4335", icon: "M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v.4l-10 6.3L2 6.4zm0 2.8V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8.8l-10 6.3z" },
-    { name: "Lokasi", handle: "Tasikmalaya, Jawa Barat", url: "https://www.google.com/maps/search/Tasikmalaya,+Jawa+Barat", color: "#2563eb", icon: "M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" },
+    { name: "Lokasi", handle: "Tasikmalaya, Jawa Barat", url: "https://www.google.com/maps/search/Tasikmalaya,+Jawa+Barat", color: "#e11d2a", icon: "M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" },
   ],
 };
 
@@ -119,32 +119,6 @@ try {
   document.documentElement.style.setProperty("--topo-dark", makeTopo("rgba(255,255,255,0.07)"));
   document.documentElement.style.setProperty("--topo-light", makeTopo("rgba(0,0,0,0.11)"));
 } catch (e) { /* tanpa pola jika canvas gagal */ }
-
-/* ---------- Bintang di hero ---------- */
-const stars = $("#stars");
-for (let i = 0; i < 70; i++) {
-  const s = document.createElementNS("http://www.w3.org/2000/svg", "circle");
-  s.setAttribute("cx", Math.random() * 1440); s.setAttribute("cy", Math.random() * 420);
-  s.setAttribute("r", Math.random() * 1.3 + 0.3); s.setAttribute("opacity", Math.random() * 0.7 + 0.2);
-  stars.appendChild(s);
-}
-
-// siluet pohon pinus: tinggi di tepi, rendah di tengah
-function trees(id, baseY, minH, maxH, gap) {
-  const g = $(id); let d = "";
-  for (let x = -20; x < 1480; x += gap * (0.6 + Math.random() * 0.6)) {
-    const edge = Math.pow(Math.abs(x - 720) / 720, 2.2);
-    const h = minH + (maxH - minH) * edge * (0.75 + Math.random() * 0.5), w = h * 0.32;
-    for (let k = 0; k < 3; k++) {
-      const top = baseY - h + k * h * 0.28, bot = baseY - h * 0.25 + k * h * 0.22;
-      d += `M${x} ${top}L${x + w * (0.6 + k * 0.25)} ${bot}L${x - w * (0.6 + k * 0.25)} ${bot}Z`;
-    }
-    d += `M${x - 4} ${baseY}h8v-${h * 0.3}h-8Z`;
-  }
-  g.innerHTML = `<path d="${d}"/><rect x="0" y="${baseY - 2}" width="1440" height="${900 - baseY + 2}"/>`;
-}
-trees("#treesBack", 830, 50, 520, 46);
-trees("#treesFront", 900, 30, 760, 70);
 
 /* ---------- Timeline ---------- */
 function renderTimeline(el, items) {
