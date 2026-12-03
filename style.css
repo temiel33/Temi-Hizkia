@@ -210,19 +210,14 @@ body:not(.nav-light) .thread { background: linear-gradient(to top, rgba(255,255,
 
 /* galeri */
 .gallery-title { text-align: center; font-size: clamp(1.6rem, 3.5vw, 2.2rem); font-weight: 800; letter-spacing: -.02em; color: #0a0a0a; margin: 70px 0 30px; }
-.gallery { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-.g-item { position: relative; margin: 0; border-radius: 16px; overflow: hidden; cursor: zoom-in; aspect-ratio: 3/4; background: #ddd; box-shadow: 0 10px 30px rgba(0,0,0,.1); }
-.g-item img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; transition: transform .5s; }
-.g-item:hover img, .g-item:focus img { transform: scale(1.06); }
+.gallery { --cols: 5; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.g-item { flex: 0 0 calc((100% - (var(--cols) - 1) * 14px) / var(--cols)); position: relative; margin: 0; border-radius: 16px; overflow: hidden; aspect-ratio: 3/4; background: #ddd; box-shadow: 0 10px 30px rgba(0,0,0,.1); }
+.g-item img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+@media (max-width: 1000px) and (min-width: 701px) { .gallery { --cols: 3; } }
 .g-item figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 14px 12px; color: #fff; font-weight: 600; font-size: .9rem; background: linear-gradient(transparent, rgba(0,0,0,.75)); }
-.lightbox { position: fixed; inset: 0; z-index: 120; background: rgba(5,5,16,.9); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 16px; opacity: 0; pointer-events: none; transition: opacity .3s; cursor: zoom-out; }
-.lightbox.open { opacity: 1; pointer-events: auto; }
-.lightbox img { max-width: 100%; max-height: 82vh; border-radius: 12px; }
-.lightbox p { color: #fff; font-weight: 600; text-align: center; }
-@media (max-width: 900px) and (min-width: 701px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 700px) {
-  .gallery { grid-template-columns: 1fr 1fr; padding: 0 16px; gap: 10px; }
-  .g-item:nth-child(5) { grid-column: span 2; aspect-ratio: 4/3; }
+  .gallery { --cols: 2; padding: 0 16px; gap: 10px; }
+  .g-item { flex-basis: calc((100% - 10px) / 2); }
 }
 
 /* ================= CONTACT ================= */

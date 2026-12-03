@@ -71,6 +71,18 @@ const DATA = {
     { img: "assets/g-aslah.jpg", pos: "40% 35%", caption: "Jersey Aslah Fit Run 2026" },
     { img: "assets/g-packing.jpg", pos: "60% 30%", caption: "Pesanan jersey siap dikirim" },
     { img: "assets/g-brilink.jpg", pos: "45% 72%", caption: "Melayani di Agen BRILink, Tasikmalaya" },
+    { img: "assets/g-tumpukan.jpg", caption: "Jersey pesanan siap dihitung dan dicek" },
+    { img: "assets/g-kantor.jpg", caption: "Di kantor admin penjualan" },
+    { img: "assets/g-serah.jpg", caption: "Serah terima jersey pesanan" },
+    { img: "assets/g-kunjungan.jpg", caption: "Kunjungan kerja" },
+    { img: "assets/g-produksi.jpg", caption: "Pesanan jersey di area produksi" },
+    { img: "assets/g-ukuran.jpg", caption: "Paket pesanan disortir per ukuran" },
+    { img: "assets/g-zunrockz.jpg", caption: "Jersey Zunrockz Apparel" },
+    { img: "assets/g-muat.jpg", caption: "Memuat pesanan ke mobil pengiriman" },
+    { img: "assets/g-aslah-jersey.jpg", caption: "Contoh jersey Aslah Fit Run 2026" },
+    { img: "assets/g-cetak.jpg", caption: "Proses cetak jersey" },
+    { img: "assets/g-koli.jpg", caption: "Pesanan dikemas per koli" },
+    { img: "assets/g-fatmawati.jpg", caption: "Jersey Fatmawati Fun Run 2026" },
   ],
 
   socials: [
@@ -228,20 +240,12 @@ $("#modalClose").addEventListener("click", closeModal);
 modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
 
-/* ---------- Galeri + lightbox ---------- */
-$("#gallery").innerHTML = DATA.gallery.map((g, i) => `
-  <figure class="g-item reveal" data-i="${i}" tabindex="0" role="button" aria-label="Perbesar: ${esc(g.caption)}">
-    <img src="${esc(g.img)}" alt="${esc(g.caption)}" loading="lazy" style="object-position:${esc(g.pos || "50% 35%")}" />
+/* ---------- Galeri (hanya tampilan) ---------- */
+$("#gallery").innerHTML = DATA.gallery.map((g) => `
+  <figure class="g-item reveal">
+    <img src="${esc(g.img)}" alt="${esc(g.caption)}" loading="lazy" draggable="false" style="object-position:${esc(g.pos || "50% 35%")}" />
     <figcaption>${esc(g.caption)}</figcaption>
   </figure>`).join("");
-const lb = $("#lightbox");
-const openLb = (i) => { const g = DATA.gallery[i]; $("#lbImg").src = g.img; $("#lbImg").alt = g.caption; $("#lbCap").textContent = g.caption; lb.classList.add("open"); };
-$$(".g-item").forEach((f) => {
-  f.addEventListener("click", () => openLb(+f.dataset.i));
-  f.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLb(+f.dataset.i); } });
-});
-lb.addEventListener("click", () => lb.classList.remove("open"));
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") lb.classList.remove("open"); });
 
 /* ---------- Sosial media ---------- */
 $("#socials").innerHTML = DATA.socials.map((s) => `
