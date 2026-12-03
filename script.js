@@ -29,13 +29,13 @@ const DATA = {
   ],
 
   work: [
-    { title: "Supervisor Admin Penjualan", img: "", emoji: "📊", g: ["#2563eb", "#06b6d4"], desc: "PT Zunrock Jaya Berkah, Bandung · Januari – November 2026. Memimpin tim admin penjualan 4 orang dan menangani 4 pesanan event (27.500 unit).", tags: ["Kepemimpinan", "Pesanan Event", "Laporan"],
+    { title: "Supervisor Admin Penjualan", img: "assets/g-booth.jpg", pos: "50% 12%", emoji: "📊", g: ["#2563eb", "#06b6d4"], desc: "PT Zunrock Jaya Berkah, Bandung · Januari – November 2026. Memimpin tim admin penjualan 4 orang dan menangani 4 pesanan event (27.500 unit).", tags: ["Kepemimpinan", "Pesanan Event", "Laporan"],
       points: ["Memimpin dan mengoordinasikan tim admin penjualan beranggotakan 4 orang", "Mengelola pesanan event sejak pencatatan dan pembuatan faktur hingga koordinasi pengiriman", "Memeriksa data pesanan, faktur, dan laporan penjualan serta menyusun laporan berkala untuk atasan", "Pesanan event: PORSENIJAR Sidrap PGRI Sulsel 2026, BTN Fatmawati Run 2026, Moluccas Finrun 2026, Aslah Fit Run 2026 — total 27.500 unit"] },
-    { title: "Staf Admin Penjualan", img: "", emoji: "🧾", g: ["#6366f1", "#8b5cf6"], desc: "PT Zunrock Jaya Berkah, Bandung · April – Desember 2025. Pencatatan pesanan, faktur, rekap penjualan, dan 4 pesanan event (7.000 unit).", tags: ["Administrasi", "Faktur"],
+    { title: "Staf Admin Penjualan", img: "assets/g-gudang.jpg", pos: "50% 32%", emoji: "🧾", g: ["#6366f1", "#8b5cf6"], desc: "PT Zunrock Jaya Berkah, Bandung · April – Desember 2025. Pencatatan pesanan, faktur, rekap penjualan, dan 4 pesanan event (7.000 unit).", tags: ["Administrasi", "Faktur"],
       points: ["Mencatat pesanan, membuat faktur, dan merekap penjualan harian serta bulanan", "Berkoordinasi dengan tim penjualan dan gudang untuk pengiriman barang", "Pesanan event: HUT PGRI Sidrap 2025, Porprov Manado Juara 2025, Kemenperin Porya Festival 2025, Atta Halilintar edisi 17 Agustus 2025 — total 7.000 unit"] },
     { title: "Social Media Specialist (Freelance)", img: "", emoji: "📱", g: ["#ec4899", "#f59e0b"], desc: "Zaurost Fashion · Januari – Maret 2025. Membuat video promosi produk fashion yang meraih 2,3 juta tayangan.", tags: ["Media Sosial", "Video", "Konten"], demo: "https://vt.tiktok.com/ZSsbX3h6P/", linkLabel: "Lihat Video",
       points: ["Membuat video promosi produk fashion yang meraih 2,3 juta tayangan", "Mengelola akun media sosial, menyusun jadwal konten, dan mengunggah materi promosi", "Menjawab komentar dan pesan dari calon pembeli"] },
-    { title: "Warung Sembako & Agen BRILink", img: "", emoji: "🏪", g: ["#10b981", "#0ea5e9"], desc: "Pengelola usaha keluarga, Tasikmalaya · 2021 – 2024. Operasional warung dan layanan transaksi BRILink.", tags: ["Ritel", "Keuangan", "Pelayanan"],
+    { title: "Warung Sembako & Agen BRILink", img: "assets/g-brilink.jpg", pos: "45% 72%", emoji: "🏪", g: ["#10b981", "#0ea5e9"], desc: "Pengelola usaha keluarga, Tasikmalaya · 2021 – 2024. Operasional warung dan layanan transaksi BRILink.", tags: ["Ritel", "Keuangan", "Pelayanan"],
       points: ["Mengelola stok, berbelanja ke pemasok, dan mencatat penjualan harian", "Melayani pelanggan untuk tarik tunai, setor tunai, transfer, dan pembayaran tagihan", "Mengelola kas harian dan mencocokkan saldo dengan catatan transaksi"] },
   ],
 
@@ -43,7 +43,7 @@ const DATA = {
     { title: "PORSENIJAR Sidrap PGRI Sulsel 2026", img: "", emoji: "🏆", g: ["#2563eb", "#7c3aed"], desc: "25.000 topi, jersey, setelan training, dan sepatu.", tags: ["2026", "25.000 unit", "Supervisor"] },
     { title: "BTN Fatmawati Run 2026", img: "", emoji: "🏃", g: ["#0ea5e9", "#22d3ee"], desc: "1.000 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "1.000 paket", "Supervisor"] },
     { title: "Moluccas Finrun 2026", img: "", emoji: "🏅", g: ["#10b981", "#06b6d4"], desc: "1.000 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "1.000 paket", "Supervisor"] },
-    { title: "Aslah Fit Run 2026", img: "", emoji: "👟", g: ["#f59e0b", "#ef4444"], desc: "500 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "500 paket", "Supervisor"] },
+    { title: "Aslah Fit Run 2026", img: "assets/g-aslah.jpg", pos: "40% 35%", emoji: "👟", g: ["#f59e0b", "#ef4444"], desc: "500 paket race pack berisi jersey, medali, nomor dada (BIB), dan tas serut.", tags: ["2026", "500 paket", "Supervisor"] },
     { title: "HUT PGRI Sidrap 2025", img: "", emoji: "👕", g: ["#6366f1", "#ec4899"], desc: "4.500 jersey.", tags: ["2025", "4.500 unit", "Staf Admin"] },
     { title: "Porprov Manado Juara 2025", img: "", emoji: "🥇", g: ["#ef4444", "#f97316"], desc: "1.400 setelan training.", tags: ["2025", "1.400 unit", "Staf Admin"] },
     { title: "Kemenperin Porya Festival 2025", img: "", emoji: "🎽", g: ["#14b8a6", "#3b82f6"], desc: "1.000 medali dan jersey.", tags: ["2025", "1.000 unit", "Staf Admin"] },
@@ -60,8 +60,17 @@ const DATA = {
 
   achievements: [
     { title: "Promosi menjadi Supervisor dalam 9 Bulan", img: "", emoji: "🚀", g: ["#f59e0b", "#eab308"], desc: "Dipromosikan dari Staf menjadi Supervisor Admin Penjualan di PT Zunrock Jaya Berkah dalam 9 bulan.", tags: ["PT Zunrock Jaya Berkah"] },
-    { title: "8 Pesanan Event · 34.500 Unit", img: "", emoji: "📦", g: ["#2563eb", "#06b6d4"], desc: "Menangani 8 pesanan event olahraga dengan total 34.500 unit, termasuk satu pesanan sebesar 25.000 unit.", tags: ["2025 – 2026"] },
+    { title: "8 Pesanan Event · 34.500 Unit", img: "assets/g-packing.jpg", pos: "60% 30%", emoji: "📦", g: ["#2563eb", "#06b6d4"], desc: "Menangani 8 pesanan event olahraga dengan total 34.500 unit, termasuk satu pesanan sebesar 25.000 unit.", tags: ["2025 – 2026"] },
     { title: "Video Promosi 2,3 Juta Tayangan", img: "", emoji: "🎥", g: ["#ec4899", "#f43f5e"], desc: "Membuat video promosi produk fashion untuk Zaurost Fashion yang meraih 2,3 juta tayangan.", tags: ["Zaurost Fashion", "2025"], demo: "https://vt.tiktok.com/ZSsbX3h6P/", linkLabel: "Lihat Video" },
+  ],
+
+  // Galeri "Di Balik Layar"
+  gallery: [
+    { img: "assets/g-gudang.jpg", pos: "50% 62%", caption: "Menyiapkan pesanan di gudang" },
+    { img: "assets/g-booth.jpg", pos: "50% 12%", caption: "Di booth event dengan jersey Zunrockz" },
+    { img: "assets/g-aslah.jpg", pos: "40% 35%", caption: "Jersey Aslah Fit Run 2026" },
+    { img: "assets/g-packing.jpg", pos: "60% 30%", caption: "Pesanan jersey siap dikirim" },
+    { img: "assets/g-brilink.jpg", pos: "45% 72%", caption: "Melayani di Agen BRILink, Tasikmalaya" },
   ],
 
   socials: [
@@ -174,7 +183,7 @@ $("#tabs").innerHTML = DATA.tabs.map((t) => `<button class="tab" data-tab="${t.k
 let currentTab = DATA.tabs[0].key;
 const ext = '<svg viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>';
 const arrow = '<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-const thumb = (it) => it.img ? `<img src="${esc(it.img)}" alt="${esc(it.title)}" loading="lazy">` : esc(it.emoji || "✨");
+const thumb = (it) => it.img ? `<img src="${esc(it.img)}" alt="${esc(it.title)}" loading="lazy" style="object-position:${esc(it.pos || "50% 30%")}">` : esc(it.emoji || "✨");
 
 function setTab(tab) {
   currentTab = tab;
@@ -218,6 +227,21 @@ const closeModal = () => { modal.classList.remove("open"); modal.setAttribute("a
 $("#modalClose").addEventListener("click", closeModal);
 modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+
+/* ---------- Galeri + lightbox ---------- */
+$("#gallery").innerHTML = DATA.gallery.map((g, i) => `
+  <figure class="g-item reveal" data-i="${i}" tabindex="0" role="button" aria-label="Perbesar: ${esc(g.caption)}">
+    <img src="${esc(g.img)}" alt="${esc(g.caption)}" loading="lazy" style="object-position:${esc(g.pos || "50% 35%")}" />
+    <figcaption>${esc(g.caption)}</figcaption>
+  </figure>`).join("");
+const lb = $("#lightbox");
+const openLb = (i) => { const g = DATA.gallery[i]; $("#lbImg").src = g.img; $("#lbImg").alt = g.caption; $("#lbCap").textContent = g.caption; lb.classList.add("open"); };
+$$(".g-item").forEach((f) => {
+  f.addEventListener("click", () => openLb(+f.dataset.i));
+  f.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLb(+f.dataset.i); } });
+});
+lb.addEventListener("click", () => lb.classList.remove("open"));
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") lb.classList.remove("open"); });
 
 /* ---------- Sosial media ---------- */
 $("#socials").innerHTML = DATA.socials.map((s) => `
